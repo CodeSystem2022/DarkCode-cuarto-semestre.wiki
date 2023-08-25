@@ -9,39 +9,49 @@ Sobre Nosotros
 
 
 Juani
+
 Apasionado por la programación desde temprana edad, Juani trae consigo una amplia experiencia en desarrollo web y diseño de interfaces de usuario. Su creatividad y habilidades técnicas lo convierten en un valioso activo para el equipo.
 
 Javier
+
 Con una sólida formación en ingeniería de software, Javier es un desarrollador polifacético que domina múltiples lenguajes de programación. Su atención meticulosa a los detalles y su enfoque analítico garantizan la calidad en cada proyecto en el que participa.
 
 
 Sebastian
-Sebastian es un apasionado de la inteligencia artificial y el aprendizaje automático. Con su profundo conocimiento en algoritmos y su habilidad para resolver problemas complejos, aporta una perspectiva única a nuestro equipo.
+
+Es un apasionado de la inteligencia artificial y el aprendizaje automático. Con su profundo conocimiento en algoritmos y su habilidad para resolver problemas complejos, aporta una perspectiva única a nuestro equipo.
 
 
 Gustavo
+
 Gustavo es un experto en seguridad informática y protección de datos. Su experiencia en ciberseguridad y su ética profesional impecable aseguran que nuestras soluciones estén protegidas contra amenazas y vulnerabilidades.
 
 
 Gabriela
+
 Gabriela es una desarrolladora full-stack con una gran pasión por la optimización de rendimiento y la experiencia del usuario. Su habilidad para encontrar el equilibrio entre la funcionalidad y la estética hacen que nuestras aplicaciones sean atractivas y eficientes.
 
 
 Federico
+
 Federico es un desarrollador backend especializado en bases de datos y arquitecturas de sistemas. Su enfoque estructurado y su capacidad para resolver problemas complejos nos ayudan a construir sistemas robustos y escalables.
 
 
 Nuestro Enfoque
+
 En Dark Code, nos enorgullece nuestro enfoque en la colaboración, la innovación y la calidad. Trabajamos juntos para superar desafíos técnicos, compartir conocimientos y crear soluciones que impulsen el progreso tecnológico.
 
 
 Proyectos Destacados
+
 Aquí en Dark Code, hemos trabajado en una amplia gama de proyectos emocionantes y desafiantes. Algunos de nuestros proyectos destacados incluyen:
 
-Desarrollo de una plataforma de comercio electrónico escalable y segura.
-Creación de una aplicación móvil de seguimiento de hábitos saludables.
-Implementación de un sistema de gestión de inventario para una cadena de tiendas minoristas.
+1. Desarrollo de una plataforma de comercio electrónico escalable y segura.
+1. Creación de una aplicación móvil de seguimiento de hábitos saludables.
+1. Implementación de un sistema de gestión de inventario para una cadena de tiendas minoristas.
+
 Únete a Dark Code
+
 Si estás interesado en unirte a nuestro equipo de desarrollo o colaborar en futuros proyectos, ¡nos encantaría saber de ti! No dudes en contactarnos a través de nuestras redes sociales o visitando nuestro sitio web.
 
 ¡Gracias por visitar la página de Dark Code en la Wiki de GitHub!
