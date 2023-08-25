@@ -1,4 +1,4 @@
-Welcome to the DarkCode-cuarto-semestre wiki!
+# Node.js
 ![image](https://github.com/CodeSystem2022/DarkCode-cuarto-semestre/assets/80373813/6af9a407-fd3b-4cd0-bca0-8b910f726c05)
 
 Node.js es un entorno de tiempo de ejecución de JavaScript de código abierto que se utiliza para ejecutar aplicaciones del lado del servidor. Permite a los desarrolladores utilizar JavaScript tanto en el lado del cliente como en el del servidor, lo que facilita la creación de aplicaciones web de alto rendimiento y escalables.
