@@ -17,7 +17,7 @@
 En Dark Code, nos enorgullece nuestro enfoque en la colaboración, la innovación y la calidad. Trabajamos juntos para superar desafíos técnicos, compartir conocimientos y crear soluciones que impulsen el progreso tecnológico.
 
 
-## Proyectos Destacados :computer:
+## Proyectos Destacados:computer:
 
 Aquí en Dark Code, hemos trabajado en una amplia gama de proyectos emocionantes y desafiantes. Algunos de nuestros proyectos destacados incluyen:
 
