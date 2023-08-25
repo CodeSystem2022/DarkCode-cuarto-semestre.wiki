@@ -8,12 +8,15 @@
 ## Sobre Nosotros
 
 
-### Juani
+### Juan Ignacio
 
 Apasionado por la programación desde temprana edad, Juani trae consigo una amplia experiencia en desarrollo web y diseño de interfaces de usuario. Su creatividad y habilidades técnicas lo convierten en un valioso activo para el equipo.
 
 
-![Foto de Perfil](https://github.com/CodeSystem2022/DarkCode-cuarto-semestre/assets/80373813/2a625b16-8861-4349-882c-6dbae1f57205)
+<p align="left">
+  <img width="100" src="https://github.com/CodeSystem2022/DarkCode-cuarto-semestre/assets/80373813/2a625b16-8861-4349-882c-6dbae1f57205">
+</p>
+
 
 ### Javier
 
@@ -40,12 +43,12 @@ Gabriela es una desarrolladora full-stack con una gran pasión por la optimizaci
 Federico es un desarrollador backend especializado en bases de datos y arquitecturas de sistemas. Su enfoque estructurado y su capacidad para resolver problemas complejos nos ayudan a construir sistemas robustos y escalables.
 
 
-Nuestro Enfoque
+## Nuestro Enfoque
 
 En Dark Code, nos enorgullece nuestro enfoque en la colaboración, la innovación y la calidad. Trabajamos juntos para superar desafíos técnicos, compartir conocimientos y crear soluciones que impulsen el progreso tecnológico.
 
 
-Proyectos Destacados :computer:
+## Proyectos Destacados :computer:
 
 Aquí en Dark Code, hemos trabajado en una amplia gama de proyectos emocionantes y desafiantes. Algunos de nuestros proyectos destacados incluyen:
 
@@ -53,7 +56,7 @@ Aquí en Dark Code, hemos trabajado en una amplia gama de proyectos emocionantes
 1. Creación de una aplicación móvil de seguimiento de hábitos saludables.
 1. Implementación de un sistema de gestión de inventario para una cadena de tiendas minoristas.
 
-Únete a Dark Code
+## Únete a Dark Code
 
 Si estás interesado en unirte a nuestro equipo de desarrollo o colaborar en futuros proyectos, ¡nos encantaría saber de ti! No dudes en contactarnos a través de nuestras redes sociales o visitando nuestro sitio web.
 
