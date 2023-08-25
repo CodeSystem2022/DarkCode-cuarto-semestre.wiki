@@ -1,4 +1,3 @@
-<h1 style="text-align: center;">{Semana 2}</h1>
 <h1 style="text-align: center;">Spring Boot</h1>
 
 <p align="center">
