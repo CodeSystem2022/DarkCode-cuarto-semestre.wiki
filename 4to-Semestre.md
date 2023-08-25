@@ -1,4 +1,4 @@
-<h1 style="text-align: center;">4to Semestre {Semana 2}</h1>
+<h1 style="text-align: center;">{Semana 2}</h1>
 
 
 <h1 style="text-align: center;">Node.js</h1>
