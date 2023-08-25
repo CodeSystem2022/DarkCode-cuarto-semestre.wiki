@@ -1,6 +1,21 @@
 <h1 style="text-align: center;">{Semana 2}</h1>
+<h1 style="text-align: center;">Spring Boot</h1>
+
+<p align="center">
+  <img width="300" src="https://trellat.es/wp-content/webp-express/webp-images/uploads/spring-boot-logo.png.webp">
+</p>
 
 
+
+Spring Boot es un framework de desarrollo de aplicaciones Java que se basa en el framework Spring. Proporciona una forma simplificada de crear aplicaciones Java empresariales, al eliminar gran parte de la configuración manual y las dependencias complejas que generalmente se requieren.
+
+Spring Boot está diseñado para facilitar el desarrollo de aplicaciones Java , al proporcionar una configuración por defecto sensata y una forma rápida de comenzar a desarrollar. Permite a los desarrolladores centrarse en la lógica de negocio de su aplicación en lugar de preocuparse por la configuración y el despliegue.
+
+Una de las características clave de Spring Boot es su capacidad para crear aplicaciones autocontenidas y autoejecutables, lo que significa que una aplicación Spring Boot se puede empaquetar como un archivo JAR que incluye todas las dependencias necesarias. Esto facilita la distribución y el despliegue de la aplicación.
+
+Spring Boot también es compatible con una amplia gama de tecnologías y marcos de trabajo, lo que lo convierte en una opción popular para el desarrollo de aplicaciones empresariales. Proporciona integración con bibliotecas y marcos comunes, como JDBC, JPA, RESTful web services y muchos más.
+
+En resumen, Spring Boot es un framework que simplifica el desarrollo de aplicaciones Java al proporcionar una configuración por defecto sensata y una forma rápida de comenzar a desarrollar. Facilita la creación de aplicaciones autocontenidas y autoejecutables, y es compatible con una amplia gama de tecnologías y marcos de trabajo.
 <h1 style="text-align: center;">Node.js</h1>
 
 
