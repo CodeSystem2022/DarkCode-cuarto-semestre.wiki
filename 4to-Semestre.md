@@ -21,13 +21,13 @@ En Dark Code, nos enorgullece nuestro enfoque en la colaboración, la innovació
 
 Aquí en Dark Code, hemos trabajado en una amplia gama de proyectos emocionantes y desafiantes. Algunos de nuestros proyectos destacados incluyen:
 
+1. Desarrollo de una Billetera Virtual
+1. Desarrollo de un crud con Django
 1. Desarrollo de una plataforma de comercio electrónico escalable y segura.
-1. Creación de una aplicación móvil de seguimiento de hábitos saludables.
-1. Implementación de un sistema de gestión de inventario para una cadena de tiendas minoristas.
 
 ## Únete a Dark Code
 
-Si estás interesado en unirte a nuestro equipo de desarrollo o colaborar en futuros proyectos, ¡nos encantaría saber de ti! No dudes en contactarnos a través de nuestras redes sociales o visitando nuestro sitio web.
+Si estás interesado en unirte a nuestro equipo de desarrollo o colaborar en futuros proyectos, ¡nos encantaría saber de ti! 
 
 ¡Gracias por visitar la página de Dark Code en la Wiki de GitHub!
 
