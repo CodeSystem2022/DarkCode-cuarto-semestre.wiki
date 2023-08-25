@@ -26,7 +26,7 @@ Apasionado por la programación desde temprana edad, Juani trae consigo una ampl
 
 ### Javier
 
-Con una sólida formación en ingeniería de software, Javier es un desarrollador polifacético que domina múltiples lenguajes de programación. Su atención meticulosa a los detalles y su enfoque analítico garantizan la calidad en cada proyecto en el que participa.
+Con una sólida formación en desarrollo de software, Javier es un desarrollador polifacético que domina múltiples lenguajes de programación. Su atención meticulosa a los detalles y su enfoque analítico garantizan la calidad en cada proyecto en el que participa.
 <p align="left">
   <img width="100" src="https://github.com/CodeSystem2022/DarkCode-cuarto-semestre/assets/80373813/3151ffe6-82bf-4193-9527-0856d8a628ed">
 </p>
