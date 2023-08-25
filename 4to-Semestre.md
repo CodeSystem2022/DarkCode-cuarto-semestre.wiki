@@ -16,6 +16,11 @@ Una de las características clave de Spring Boot es su capacidad para crear apli
 Spring Boot también es compatible con una amplia gama de tecnologías y marcos de trabajo, lo que lo convierte en una opción popular para el desarrollo de aplicaciones empresariales. Proporciona integración con bibliotecas y marcos comunes, como JDBC, JPA, RESTful web services y muchos más.
 
 En resumen, Spring Boot es un framework que simplifica el desarrollo de aplicaciones Java al proporcionar una configuración por defecto sensata y una forma rápida de comenzar a desarrollar. Facilita la creación de aplicaciones autocontenidas y autoejecutables, y es compatible con una amplia gama de tecnologías y marcos de trabajo.
+[Documentación Oficial](https://spring.io/projects/spring-boot)# Spring boot
+
+
+[Documentación Alternativa](https://devdocs.io/spring_boot/)# Spring boot
+
 <h1 style="text-align: center;">Node.js</h1>
 
 
@@ -39,5 +44,5 @@ En resumen, Node.js es un entorno de tiempo de ejecución de JavaScript que perm
 [Documentación Oficial](https://nodejs.org/es/docs)# Node.js
 
 
-[Documentación Alternativa](https://devdocs.io/node/)# Node.js> 1. * 
+[Documentación Alternativa](https://devdocs.io/node/)# Node.js
 
