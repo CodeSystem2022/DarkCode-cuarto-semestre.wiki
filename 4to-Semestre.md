@@ -1,12 +1,14 @@
 # Dark Code - Grupo de Desarrollo
 
 
-¡Bienvenido a la página de Dark Code en la Wiki de GitHub! Somos un grupo de desarrollo de la Universidad Tecnológica Nacional (UTN), dedicados a explorar y crear soluciones tecnológicas innovadoras.
 
-
+<p align="center">
+  <img width="300" src="https://github.com/CodeSystem2022/DarkCode-cuarto-semestre/assets/80373813/e55a7391-c7dc-4d99-8811-3ab1fe88dce7">
+</p>
 
 ## Sobre Nosotros
 
+¡Bienvenido a la página de Dark Code en la Wiki de GitHub! Somos un grupo de desarrollo de la Universidad Tecnológica Nacional (UTN), dedicados a explorar y crear soluciones tecnológicas innovadoras.
 
 ### Juan Ignacio
 
